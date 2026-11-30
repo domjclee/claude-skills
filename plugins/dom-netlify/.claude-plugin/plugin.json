@@ -1,0 +1,6 @@
+{
+  "name": "dom-netlify",
+  "version": "1.0.0",
+  "description": "Skills for apps hosted on Netlify",
+  "author": { "name": "Dominic Lee" }
+}
