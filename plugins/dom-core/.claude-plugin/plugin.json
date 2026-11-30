@@ -1,0 +1,6 @@
+{
+  "name": "dom-core",
+  "version": "1.0.0",
+  "description": "Shared skills for every app: mobile polish, edge-case QA, React structure and performance, UI audits, Supabase, planning and debugging discipline",
+  "author": { "name": "Dominic Lee" }
+}

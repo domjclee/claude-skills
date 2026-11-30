@@ -1,0 +1,25 @@
+{
+  "name": "dom-skills",
+  "owner": { "name": "Dominic Lee" },
+  "metadata": {
+    "description": "Dom's shared Claude Code skills for React + Vite + TS + Supabase web apps",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dom-core",
+      "source": "./plugins/dom-core",
+      "description": "Every app: mobile polish, edge-case QA, React structure and performance, UI audits, Supabase, planning and debugging discipline"
+    },
+    {
+      "name": "dom-cloudflare",
+      "source": "./plugins/dom-cloudflare",
+      "description": "Apps hosted on Cloudflare (Darkroom, portfolio): framework deploys, Wrangler, web performance"
+    },
+    {
+      "name": "dom-netlify",
+      "source": "./plugins/dom-netlify",
+      "description": "Apps hosted on Netlify (Makan Club, manhwa tracker, NPC Mode): netlify.toml config and deploys"
+    }
+  ]
+}

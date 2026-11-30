@@ -1,0 +1,6 @@
+{
+  "name": "dom-cloudflare",
+  "version": "1.0.0",
+  "description": "Skills for apps hosted on Cloudflare",
+  "author": { "name": "Dominic Lee" }
+}
